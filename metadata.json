@@ -1,0 +1,6 @@
+{
+  "name": "EVE Creative Studio",
+  "description": "A creative storytelling, content, and brand communication studio transforming ideas into meaningful writing, branding, and creative production.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
